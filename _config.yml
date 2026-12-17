@@ -1,6 +1,6 @@
 title: Filmstrip
 description: Analog pictures taken with the Yashica FX-3 and maybe other cameras.
-url: https://filmstrip.carlosjtacon.com 
+url: https://filmstrip.dev 
 permalink: "/:categories/:title"
 
 collections:
