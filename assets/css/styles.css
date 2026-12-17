@@ -13,9 +13,11 @@
     --colorWhite: rgb(230, 230, 230);
     --colorAccentRed: rgb(235 29 38);
     --colorAccentOrange: rgb(255 183 0);
-    
+
     --inkColor: var(--colorWhite);
     --backgroundColor: var(--colorBlack);
+
+    color-scheme: only light; // Avoids automatic dark mode
 }
 
 body {
@@ -61,7 +63,7 @@ p + p {
     margin: 2em auto 1em auto;
 }
 
-.grid { 
+.grid {
     width: 100vw;
     height: 100vh;
     display: grid;
@@ -183,7 +185,7 @@ p + p {
 }
 
 /* DESKTOP OVERRIDES */
-@media all and (min-width: 1024px) { 
+@media all and (min-width: 1024px) {
     body {
         font-size: 1em;
     }
@@ -210,7 +212,7 @@ p + p {
         margin: auto;
     }
 
-    .grid { 
+    .grid {
         grid-template-columns: 50vw 50vw;
     }
 }
